@@ -1,0 +1,40 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: walletdb
+      POSTGRES_USER: walletuser
+      POSTGRES_PASSWORD: walletpass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data_prod:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U walletuser -d walletdb"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: https://+:8081;http://+:8080
+      ConnectionStrings__DefaultConnection: "${DB_CONNECTION_STRING}"
+      Jwt__Key: "${JWT_SECRET_KEY}"
+      Jwt__Issuer: "${JWT_ISSUER:-WalletApi}"
+      Jwt__Audience: "${JWT_AUDIENCE:-WalletApiClient}"
+      Cors__AllowedOrigins__0: "${CORS_ORIGIN_0}"
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data_prod:

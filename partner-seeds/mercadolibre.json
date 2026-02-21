@@ -1,0 +1,46 @@
+{
+  "id": "mercadolibre",
+  "name": "Mercado Pago Alcancía",
+  "companyName": "Mercado Libre",
+  "currency": "ARS",
+  "locale": "es",
+  "mode": "SAAS",
+  "theme": {
+    "primaryColor": "#FFE600",
+    "secondaryColor": "#F5F5F5",
+    "accentColor": "#3D7CB8",
+    "backgroundColor": "#FFFEF0",
+    "surfaceColor": "#F9F9F9",
+    "textPrimary": "#333333",
+    "textSecondary": "#777777",
+    "textOnPrimary": "#333333",
+    "statusSuccess": "#4CAF50",
+    "statusError": "#F44336",
+    "statusWarning": "#FF9800",
+    "statusInfo": "#2196F3",
+    "fontFamily": "\"Proxima Nova\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "logoUrl": "https://cdn.freelogovectors.net/wp-content/uploads/2023/11/mercado-libre-logo-freelogovectors.net_.png",
+    "bannerUrl": "https://s3-alpha.figma.com/hub/file/2687978069/086daafa-29da-4090-b5b6-26d2186006e1-cover.png",
+    "faviconUrl": "/assets/favicons/mercadolibre.ico",
+    "appName": "Mercado Pago Alcancía"
+  },
+  "copy": {
+    "dashboard": {
+      "title": "Alcancía Mercado Libre",
+      "balanceLabel": "Saldo Disponible",
+      "interestLabel": "Ganancias Mensuales",
+      "transactionsLabel": "Mis Movimientos",
+      "releaseButton": "Retirar Dinero",
+      "saveButton": "Nuevo ahorro"
+    },
+    "expenseManager": {
+      "title": "Reporte de Gastos",
+      "monthlyIncome": "Dinero Recibido",
+      "expenses": "Total Gastado",
+      "savings": "Dinero Guardado",
+      "expensesByCategory": "Gasto por Categoría",
+      "savingsPerformance": "Análisis de Ahorros",
+      "recommendations": "Consejos para Ahorrar"
+    }
+  }
+}

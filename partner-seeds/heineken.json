@@ -1,0 +1,46 @@
+{
+  "id": "heineken",
+  "name": "Heineken Wallet",
+  "companyName": "Heineken N.V.",
+  "currency": "USD",
+  "locale": "en",
+  "mode": "BAAS",
+  "theme": {
+    "primaryColor": "#00853F",
+    "secondaryColor": "#F0FAF4",
+    "accentColor": "#D50000",
+    "backgroundColor": "#F8FAF8",
+    "surfaceColor": "#FFFFFF",
+    "textPrimary": "#1B2B1F",
+    "textSecondary": "#5A7060",
+    "textOnPrimary": "#FFFFFF",
+    "statusSuccess": "#00853F",
+    "statusError": "#D50000",
+    "statusWarning": "#F59E0B",
+    "statusInfo": "#0EA5E9",
+    "fontFamily": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Heineken_Logo.svg/2560px-Heineken_Logo.svg.png",
+    "bannerUrl": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=1200&q=80",
+    "faviconUrl": "/assets/favicons/heineken.ico",
+    "appName": "Heineken Wallet"
+  },
+  "copy": {
+    "dashboard": {
+      "title": "My Heineken Wallet",
+      "balanceLabel": "Available Balance",
+      "interestLabel": "Monthly Earnings",
+      "transactionsLabel": "Recent Transactions",
+      "releaseButton": "Transfer Funds",
+      "saveButton": "Add Funds"
+    },
+    "expenseManager": {
+      "title": "Spending Overview",
+      "monthlyIncome": "Monthly Income",
+      "expenses": "Total Expenses",
+      "savings": "Savings",
+      "expensesByCategory": "Spending by Category",
+      "savingsPerformance": "Savings Evolution",
+      "recommendations": "Personalized Tips"
+    }
+  }
+}

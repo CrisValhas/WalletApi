@@ -1,0 +1,46 @@
+{
+  "id": "santander",
+  "name": "Santander Alcancía",
+  "companyName": "Banco Santander",
+  "currency": "USD",
+  "locale": "es",
+  "mode": "SAAS",
+  "theme": {
+    "primaryColor": "#EC0000",
+    "secondaryColor": "#F7F7F7",
+    "accentColor": "#EC0000",
+    "backgroundColor": "#FFFFFF",
+    "surfaceColor": "#F5F5F5",
+    "textPrimary": "#222222",
+    "textSecondary": "#767676",
+    "textOnPrimary": "#FFFFFF",
+    "statusSuccess": "#00A650",
+    "statusError": "#EC0000",
+    "statusWarning": "#FF9500",
+    "statusInfo": "#0079C1",
+    "fontFamily": "\"Santander Headline\", \"Santander Text\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Banco_Santander_Logotipo.svg/2560px-Banco_Santander_Logotipo.svg.png",
+    "bannerUrl": "https://images.unsplash.com/photo-1541354329998-f4d9a9f9297f?w=1200&q=80",
+    "faviconUrl": "/assets/favicons/santander.ico",
+    "appName": "Santander Alcancía"
+  },
+  "copy": {
+    "dashboard": {
+      "title": "Mi Alcancía Santander",
+      "balanceLabel": "Saldo Total",
+      "interestLabel": "Rendimiento Mensual",
+      "transactionsLabel": "Transacciones Recientes",
+      "releaseButton": "Transferir Fondos",
+      "saveButton": "Nuevo ahorro"
+    },
+    "expenseManager": {
+      "title": "Análisis de Gastos",
+      "monthlyIncome": "Ingresos Mensuales",
+      "expenses": "Gastos Totales",
+      "savings": "Ahorros Logrados",
+      "expensesByCategory": "Gastos por Categoría",
+      "savingsPerformance": "Desempeño de Ahorros",
+      "recommendations": "Recomendaciones Personalizadas"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ypf",
+  "name": "YPF Billetera",
+  "companyName": "YPF S.A.",
+  "currency": "ARS",
+  "locale": "es",
+  "mode": "SAAS",
+  "theme": {
+    "primaryColor": "#003F8A",
+    "secondaryColor": "#E8EEF6",
+    "accentColor": "#FFB81C",
+    "backgroundColor": "#F0F4FA",
+    "surfaceColor": "#FFFFFF",
+    "textPrimary": "#1A1A2E",
+    "textSecondary": "#637083",
+    "textOnPrimary": "#FFFFFF",
+    "statusSuccess": "#22C55E",
+    "statusError": "#EF4444",
+    "statusWarning": "#F59E0B",
+    "statusInfo": "#3B82F6",
+    "fontFamily": "\"Source Sans 3\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Logo_ypf.svg/1200px-Logo_ypf.svg.png",
+    "bannerUrl": "https://images.unsplash.com/photo-1561494861-aef7a5c2be52?w=1200&q=80",
+    "faviconUrl": "/assets/favicons/ypf.ico",
+    "appName": "YPF Billetera"
+  },
+  "copy": {
+    "dashboard": {
+      "title": "Mi Billetera YPF",
+      "balanceLabel": "Saldo Disponible",
+      "interestLabel": "Beneficio Mensual",
+      "transactionsLabel": "Últimos Movimientos",
+      "releaseButton": "Transferir Fondos",
+      "saveButton": "Nuevo depósito"
+    },
+    "expenseManager": {
+      "title": "Control de Gastos",
+      "monthlyIncome": "Ingresos Mensuales",
+      "expenses": "Gastos del Mes",
+      "savings": "Ahorro Acumulado",
+      "expensesByCategory": "Gastos por Categoría",
+      "savingsPerformance": "Evolución de Ahorros",
+      "recommendations": "Recomendaciones Personalizadas"
+    }
+  }
+}
